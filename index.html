@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - Fade memo</title>
+  <style>
+    :root {
+      --primary: #5856D6;
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text: #1A1A1A;
+      --muted: #8E8E93;
+      --border: #E5E5EA;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 0;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+    }
+
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+
+    .lang-toggle button {
+      padding: 8px 20px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-toggle button.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 16px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      background: var(--surface);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--bg);
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    td:first-child {
+      font-weight: 500;
+    }
+
+    .contact-email {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-email:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #7B79E8;
+        --bg: #000000;
+        --surface: #1C1C1E;
+        --text: #F2F2F7;
+        --muted: #8E8E93;
+        --border: #38383A;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fade memo</h1>
+    <p>プライバシーポリシー / Privacy Policy</p>
+  </header>
+
+  <main>
+    <div class="lang-toggle">
+      <button id="btn-ja" class="active" onclick="switchLang('ja')">日本語</button>
+      <button id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
+
+    <!-- 日本語版 -->
+    <div id="section-ja" class="lang-section active">
+      <p style="color: var(--muted); font-size: 13px; margin-bottom: 24px;">最終更新日: 2025年7月1日</p>
+
+      <h2>はじめに</h2>
+      <p>本プライバシーポリシーは、モバイルアプリケーション「Fade memo」（以下「本アプリ」）における個人情報の取り扱いについて説明するものです。本アプリは、ユーザーのプライバシーを最大限に尊重し、個人データの収集を行わない設計となっています。</p>
+
+      <h2>情報の収集について</h2>
+      <p>本アプリは、以下の方針に基づき運営されています。</p>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>個人情報の収集</td><td>一切行いません</td></tr>
+        <tr><td>アカウント登録</td><td>不要です</td></tr>
+        <tr><td>メールアドレス</td><td>収集しません</td></tr>
+        <tr><td>位置情報</td><td>収集しません</td></tr>
+        <tr><td>利用状況の追跡</td><td>行いません</td></tr>
+        <tr><td>広告識別子</td><td>使用しません</td></tr>
+        <tr><td>サードパーティ分析ツール</td><td>使用しません</td></tr>
+      </table>
+
+      <h2>データの保存</h2>
+      <p>本アプリで作成されたメモデータは、すべてお使いの端末内（ローカルストレージ）にのみ保存されます。外部サーバーへのデータ送信は一切行いません。</p>
+      <ul>
+        <li>メモの内容はお使いの端末のみに保存されます</li>
+        <li>インターネット接続がなくても本アプリは動作します</li>
+        <li>アプリを削除すると、端末内のすべてのメモデータが削除されます</li>
+      </ul>
+
+      <h2>通知について</h2>
+      <p>本アプリは、メモの寿命が残り24時間を切った際にローカル通知を送信する機能を有しています。この通知はお使いの端末内で処理され、外部サーバーを経由しません。通知の許可は端末の設定からいつでも変更できます。</p>
+
+      <h2>第三者への情報提供</h2>
+      <p>本アプリは個人情報を収集しないため、第三者への情報提供、共有、販売は一切行いません。</p>
+
+      <h2>お子様のプライバシー</h2>
+      <p>本アプリは個人情報を収集しないため、13歳未満のお子様を含むすべての年齢のユーザーに安全にご利用いただけます。</p>
+
+      <h2>プライバシーポリシーの変更</h2>
+      <p>本ポリシーを変更する場合は、本ページにて更新版を掲載します。重要な変更がある場合は、アプリのアップデート情報にてお知らせします。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問やお問い合わせは、以下までご連絡ください。</p>
+      <p><strong>メール:</strong> <a href="mailto:YOUR_EMAIL@example.com" class="contact-email">YOUR_EMAIL@example.com</a></p>
+    </div>
+
+    <!-- English Version -->
+    <div id="section-en" class="lang-section">
+      <p style="color: var(--muted); font-size: 13px; margin-bottom: 24px;">Last Updated: July 1, 2025</p>
+
+      <h2>Introduction</h2>
+      <p>This Privacy Policy describes how the mobile application "Fade memo" (hereinafter "the App") handles personal information. The App is designed with maximum respect for user privacy and does not collect any personal data.</p>
+
+      <h2>Information Collection</h2>
+      <p>The App operates under the following principles:</p>
+      <table>
+        <tr><th>Item</th><th>Details</th></tr>
+        <tr><td>Personal information collection</td><td>None</td></tr>
+        <tr><td>Account registration</td><td>Not required</td></tr>
+        <tr><td>Email address</td><td>Not collected</td></tr>
+        <tr><td>Location data</td><td>Not collected</td></tr>
+        <tr><td>Usage tracking</td><td>None</td></tr>
+        <tr><td>Advertising identifiers</td><td>Not used</td></tr>
+        <tr><td>Third-party analytics</td><td>Not used</td></tr>
+      </table>
+
+      <h2>Data Storage</h2>
+      <p>All memo data created in the App is stored exclusively on your device (local storage). No data is transmitted to external servers.</p>
+      <ul>
+        <li>Memo content is stored only on your device</li>
+        <li>The App functions without an internet connection</li>
+        <li>Deleting the App will permanently remove all memo data from your device</li>
+      </ul>
+
+      <h2>Notifications</h2>
+      <p>The App has the ability to send local notifications when a memo's lifespan drops below 24 hours. These notifications are processed entirely on your device and do not pass through external servers. Notification permissions can be changed at any time in your device settings.</p>
+
+      <h2>Disclosure to Third Parties</h2>
+      <p>Since the App does not collect personal information, there is no disclosure, sharing, or sale of information to third parties.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>Since the App does not collect personal information, it is safe for users of all ages, including children under 13.</p>
+
+      <h2>Changes to This Privacy Policy</h2>
+      <p>If we make changes to this policy, the updated version will be posted on this page. Significant changes will be communicated through app update notes.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:YOUR_EMAIL@example.com" class="contact-email">YOUR_EMAIL@example.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Fade memo. All rights reserved.
+  </footer>
+
+  <script>
+    function switchLang(lang) {
+      document.getElementById('section-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('section-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
