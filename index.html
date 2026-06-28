@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>プライバシーポリシー - Fade memo</title>
+  <title>サポート - Fade memo</title>
   <style>
     :root {
       --primary: #5856D6;
+      --primary-light: #7B79E8;
       --bg: #FAFAFA;
       --surface: #FFFFFF;
       --text: #1A1A1A;
@@ -25,26 +26,24 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.8;
-      padding: 0;
     }
 
     header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 24px 20px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: white;
+      padding: 48px 20px 40px;
       text-align: center;
     }
 
     header h1 {
-      font-size: 24px;
+      font-size: 28px;
       font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 4px;
+      margin-bottom: 8px;
     }
 
     header p {
-      font-size: 13px;
-      color: var(--muted);
+      font-size: 15px;
+      opacity: 0.9;
     }
 
     main {
@@ -85,73 +84,102 @@
       display: block;
     }
 
-    h2 {
+    .section-title {
       font-size: 20px;
       font-weight: 700;
-      margin-top: 32px;
-      margin-bottom: 12px;
+      margin-top: 36px;
+      margin-bottom: 16px;
       color: var(--text);
     }
 
-    h3 {
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 12px;
+    }
+
+    .faq-item h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
+
+    .faq-item p {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .contact-card h3 {
       font-size: 16px;
       font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .contact-card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    .contact-card a:hover {
+      opacity: 0.85;
+    }
+
+    .app-info {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
       margin-top: 24px;
-      margin-bottom: 8px;
-      color: var(--text);
     }
 
-    p {
-      margin-bottom: 16px;
-      font-size: 15px;
-      color: var(--text);
-    }
-
-    ul {
-      margin-bottom: 16px;
-      padding-left: 20px;
-    }
-
-    ul li {
-      margin-bottom: 8px;
-      font-size: 15px;
-    }
-
-    table {
+    .app-info table {
       width: 100%;
       border-collapse: collapse;
-      margin-bottom: 20px;
-      background: var(--surface);
-      border-radius: 8px;
-      overflow: hidden;
-      border: 1px solid var(--border);
     }
 
-    th, td {
-      padding: 12px 16px;
-      text-align: left;
+    .app-info td {
+      padding: 8px 0;
       font-size: 14px;
       border-bottom: 1px solid var(--border);
     }
 
-    th {
-      background: var(--bg);
-      font-weight: 600;
+    .app-info tr:last-child td {
+      border-bottom: none;
+    }
+
+    .app-info td:first-child {
       color: var(--muted);
+      width: 40%;
     }
 
-    td:first-child {
+    .app-info td:last-child {
       font-weight: 500;
-    }
-
-    .contact-email {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .contact-email:hover {
-      text-decoration: underline;
     }
 
     footer {
@@ -162,9 +190,15 @@
       font-size: 13px;
     }
 
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --primary: #7B79E8;
+        --primary-light: #9B99F0;
         --bg: #000000;
         --surface: #1C1C1E;
         --text: #F2F2F7;
@@ -177,7 +211,7 @@
 <body>
   <header>
     <h1>Fade memo</h1>
-    <p>プライバシーポリシー / Privacy Policy</p>
+    <p>サポート / Support</p>
   </header>
 
   <main>
@@ -188,97 +222,130 @@
 
     <!-- 日本語版 -->
     <div id="section-ja" class="lang-section active">
-      <p style="color: var(--muted); font-size: 13px; margin-bottom: 24px;">最終更新日: 2025年7月1日</p>
+      <h2 class="section-title">よくある質問</h2>
 
-      <h2>はじめに</h2>
-      <p>本プライバシーポリシーは、モバイルアプリケーション「Fade memo」（以下「本アプリ」）における個人情報の取り扱いについて説明するものです。本アプリは、ユーザーのプライバシーを最大限に尊重し、個人データの収集を行わない設計となっています。</p>
+      <div class="faq-item">
+        <h3>Q. メモが消えてしまいました。復元できますか？</h3>
+        <p>寿命が切れたメモは「忘れたメモ」タブに自動的に移動します。タブを開いて「復元」ボタンを押すと、メモ一覧に戻すことができます。</p>
+      </div>
 
-      <h2>情報の収集について</h2>
-      <p>本アプリは、以下の方針に基づき運営されています。</p>
-      <table>
-        <tr><th>項目</th><th>内容</th></tr>
-        <tr><td>個人情報の収集</td><td>一切行いません</td></tr>
-        <tr><td>アカウント登録</td><td>不要です</td></tr>
-        <tr><td>メールアドレス</td><td>収集しません</td></tr>
-        <tr><td>位置情報</td><td>収集しません</td></tr>
-        <tr><td>利用状況の追跡</td><td>行いません</td></tr>
-        <tr><td>広告識別子</td><td>使用しません</td></tr>
-        <tr><td>サードパーティ分析ツール</td><td>使用しません</td></tr>
-      </table>
+      <div class="faq-item">
+        <h3>Q. メモを消えないようにするには？</h3>
+        <p>メモを長押しして「ピン留め」を選択するか、編集画面でピンアイコンをタップしてください。ピン留めされたメモはフェードせず永続的に保持されます。</p>
+      </div>
 
-      <h2>データの保存</h2>
-      <p>本アプリで作成されたメモデータは、すべてお使いの端末内（ローカルストレージ）にのみ保存されます。外部サーバーへのデータ送信は一切行いません。</p>
-      <ul>
-        <li>メモの内容はお使いの端末のみに保存されます</li>
-        <li>インターネット接続がなくても本アプリは動作します</li>
-        <li>アプリを削除すると、端末内のすべてのメモデータが削除されます</li>
-      </ul>
+      <div class="faq-item">
+        <h3>Q. メモの寿命を変更できますか？</h3>
+        <p>はい。メモの編集画面で「寿命」セクションから 1時間 / 24時間 / 72時間 / 7日 / 無期限 / カスタム期間を選択できます。</p>
+      </div>
 
-      <h2>通知について</h2>
-      <p>本アプリは、メモの寿命が残り24時間を切った際にローカル通知を送信する機能を有しています。この通知はお使いの端末内で処理され、外部サーバーを経由しません。通知の許可は端末の設定からいつでも変更できます。</p>
+      <div class="faq-item">
+        <h3>Q. データはクラウドに保存されますか？</h3>
+        <p>いいえ。すべてのメモデータはお使いの端末内にのみ保存されます。インターネット接続は不要で、外部サーバーへのデータ送信は一切行いません。</p>
+      </div>
 
-      <h2>第三者への情報提供</h2>
-      <p>本アプリは個人情報を収集しないため、第三者への情報提供、共有、販売は一切行いません。</p>
+      <div class="faq-item">
+        <h3>Q. アプリを削除するとメモは消えますか？</h3>
+        <p>はい。アプリを削除すると端末内のすべてのメモデータが完全に削除されます。重要なメモはピン留めし、必要に応じてテキストをコピーして別の場所に保存してください。</p>
+      </div>
 
-      <h2>お子様のプライバシー</h2>
-      <p>本アプリは個人情報を収集しないため、13歳未満のお子様を含むすべての年齢のユーザーに安全にご利用いただけます。</p>
+      <div class="faq-item">
+        <h3>Q. 通知が届きません。</h3>
+        <p>端末の「設定」→「通知」→「Fade memo」で通知が許可されているか確認してください。また、初回起動時に通知の許可を求めるダイアログで「許可」を選択する必要があります。</p>
+      </div>
 
-      <h2>プライバシーポリシーの変更</h2>
-      <p>本ポリシーを変更する場合は、本ページにて更新版を掲載します。重要な変更がある場合は、アプリのアップデート情報にてお知らせします。</p>
+      <div class="faq-item">
+        <h3>Q. 機種変更時にデータを移行できますか？</h3>
+        <p>iOSの場合、iCloudバックアップまたはiTunesバックアップからの復元でデータが引き継がれる場合があります。Androidの場合、端末のバックアップ機能に依存します。確実な移行を保証するものではありませんのでご了承ください。</p>
+      </div>
 
-      <h2>お問い合わせ</h2>
-      <p>本プライバシーポリシーに関するご質問やお問い合わせは、以下までご連絡ください。</p>
-      <p><strong>メール:</strong> <a href="mailto:kakeccho.dayo@gmail.com" class="contact-email">kakeccho.dayo@gmail.com</a></p>
+      <h2 class="section-title">お問い合わせ</h2>
+
+      <div class="contact-card">
+        <h3>問題が解決しない場合</h3>
+        <p>上記のFAQで解決しない場合は、メールにてお問い合わせください。<br>通常2〜3営業日以内にご返信いたします。</p>
+        <a href="mailto:kakeccho.dayo@gmail.com">メールで問い合わせる</a>
+      </div>
+
+      <h2 class="section-title">アプリ情報</h2>
+
+      <div class="app-info">
+        <table>
+          <tr><td>アプリ名</td><td>Fade memo</td></tr>
+          <tr><td>バージョン</td><td>1.0.0</td></tr>
+          <tr><td>対応OS</td><td>iOS 16.0以降 / Android 7.0以降</td></tr>
+          <tr><td>価格</td><td>無料</td></tr>
+          <tr><td>カテゴリ</td><td>仕事効率化</td></tr>
+          <tr><td>開発者</td><td>Kakeccho</td></tr>
+        </table>
+      </div>
     </div>
 
     <!-- English Version -->
     <div id="section-en" class="lang-section">
-      <p style="color: var(--muted); font-size: 13px; margin-bottom: 24px;">Last Updated: July 1, 2025</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
 
-      <h2>Introduction</h2>
-      <p>This Privacy Policy describes how the mobile application "Fade memo" (hereinafter "the App") handles personal information. The App is designed with maximum respect for user privacy and does not collect any personal data.</p>
+      <div class="faq-item">
+        <h3>Q. My memo disappeared. Can I recover it?</h3>
+        <p>Memos that have expired are automatically moved to the "Forgotten Memos" tab. Open the tab and tap the "Restore" button to bring it back to your memo list.</p>
+      </div>
 
-      <h2>Information Collection</h2>
-      <p>The App operates under the following principles:</p>
-      <table>
-        <tr><th>Item</th><th>Details</th></tr>
-        <tr><td>Personal information collection</td><td>None</td></tr>
-        <tr><td>Account registration</td><td>Not required</td></tr>
-        <tr><td>Email address</td><td>Not collected</td></tr>
-        <tr><td>Location data</td><td>Not collected</td></tr>
-        <tr><td>Usage tracking</td><td>None</td></tr>
-        <tr><td>Advertising identifiers</td><td>Not used</td></tr>
-        <tr><td>Third-party analytics</td><td>Not used</td></tr>
-      </table>
+      <div class="faq-item">
+        <h3>Q. How do I prevent a memo from disappearing?</h3>
+        <p>Long-press a memo and select "Pin", or tap the pin icon in the edit screen. Pinned memos will never fade and are kept permanently.</p>
+      </div>
 
-      <h2>Data Storage</h2>
-      <p>All memo data created in the App is stored exclusively on your device (local storage). No data is transmitted to external servers.</p>
-      <ul>
-        <li>Memo content is stored only on your device</li>
-        <li>The App functions without an internet connection</li>
-        <li>Deleting the App will permanently remove all memo data from your device</li>
-      </ul>
+      <div class="faq-item">
+        <h3>Q. Can I change a memo's lifespan?</h3>
+        <p>Yes. In the memo edit screen, you can choose from 1 hour / 24 hours / 72 hours / 7 days / Permanent / Custom duration in the "Lifespan" section.</p>
+      </div>
 
-      <h2>Notifications</h2>
-      <p>The App has the ability to send local notifications when a memo's lifespan drops below 24 hours. These notifications are processed entirely on your device and do not pass through external servers. Notification permissions can be changed at any time in your device settings.</p>
+      <div class="faq-item">
+        <h3>Q. Is my data stored in the cloud?</h3>
+        <p>No. All memo data is stored exclusively on your device. No internet connection is required, and no data is ever sent to external servers.</p>
+      </div>
 
-      <h2>Disclosure to Third Parties</h2>
-      <p>Since the App does not collect personal information, there is no disclosure, sharing, or sale of information to third parties.</p>
+      <div class="faq-item">
+        <h3>Q. Will my memos be deleted if I uninstall the app?</h3>
+        <p>Yes. Uninstalling the app will permanently delete all memo data from your device. Please pin important memos and copy the text elsewhere if needed.</p>
+      </div>
 
-      <h2>Children's Privacy</h2>
-      <p>Since the App does not collect personal information, it is safe for users of all ages, including children under 13.</p>
+      <div class="faq-item">
+        <h3>Q. I'm not receiving notifications.</h3>
+        <p>Check your device Settings → Notifications → Fade memo to ensure notifications are enabled. You also need to allow notifications when prompted on first launch.</p>
+      </div>
 
-      <h2>Changes to This Privacy Policy</h2>
-      <p>If we make changes to this policy, the updated version will be posted on this page. Significant changes will be communicated through app update notes.</p>
+      <div class="faq-item">
+        <h3>Q. Can I transfer data when switching devices?</h3>
+        <p>On iOS, data may be preserved through iCloud or iTunes backup restoration. On Android, it depends on the device's backup features. We cannot guarantee seamless data migration.</p>
+      </div>
 
-      <h2>Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-      <p><strong>Email:</strong> <a href="mailto:kakeccho.dayo@gmail.com" class="contact-email">kakeccho.dayo@gmail.com</a></p>
+      <h2 class="section-title">Contact Us</h2>
+
+      <div class="contact-card">
+        <h3>Still need help?</h3>
+        <p>If the FAQ above doesn't solve your issue, please contact us via email.<br>We typically respond within 2-3 business days.</p>
+        <a href="mailto:kakeccho.dayo@gmail.com">Send Email</a>
+      </div>
+
+      <h2 class="section-title">App Information</h2>
+
+      <div class="app-info">
+        <table>
+          <tr><td>App Name</td><td>Fade memo</td></tr>
+          <tr><td>Version</td><td>1.0.0</td></tr>
+          <tr><td>Requirements</td><td>iOS 16.0+ / Android 7.0+</td></tr>
+          <tr><td>Price</td><td>Free</td></tr>
+          <tr><td>Category</td><td>Productivity</td></tr>
+          <tr><td>Developer</td><td>Kakeccho</td></tr>
+        </table>
+      </div>
     </div>
   </main>
 
   <footer>
-    &copy; 2025 Fade memo. All rights reserved.
+    <p>&copy; 2025 Fade memo. All rights reserved.</p>
+    <p style="margin-top: 8px;"><a href="../privacy-policy-page/">プライバシーポリシー / Privacy Policy</a></p>
   </footer>
 
   <script>
